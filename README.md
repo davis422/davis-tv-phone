@@ -1,2 +1,41 @@
-# davis-tv-phone
-The greatest IPTV player of all time, for Android phones. A real TV guide, movies and series. Free, no ads. Works with your own Xtream Codes login.
+# Davis TV for Android phones
+
+**The greatest IPTV player of all time, now in your pocket.** (According to Davis. Try it and argue with him.)
+
+Davis TV turns your IPTV subscription into a proper TV experience on your phone, with a real channel guide built for your thumb. Free, with no ads.
+
+### [⬇ Download Davis TV for Android phones](https://github.com/davis422/davis-tv-phone/releases/latest)
+
+| Guide | Categories | Movies |
+| --- | --- | --- |
+| ![The guide with a channel playing at the top](picture-guide.png) | ![The list of categories](picture-groups.png) | ![The movie wall](picture-movies.png) |
+
+**Turn your phone sideways for the full picture**
+
+![A football game in full screen](picture-fullscreen.png)
+
+*The channels, shows and movies in these pictures are made up for the demo.*
+
+## What makes it great
+
+- **A real TV guide.** See what's on now and what's coming up while you keep watching at the top.
+- **Only the channels you care about.** Pick the categories you want and hide the rest.
+- **Movies and series too.** Pick up where you left off.
+- **Search, favorites and recently watched**, so you're never scrolling through thousands of channels.
+
+## Get started
+
+1. On your phone, download the APK from the [latest release](https://github.com/davis422/davis-tv-phone/releases/latest) and open it.
+2. If Android asks, allow installs from your browser.
+3. Sign in with the Xtream Codes login from your IPTV provider: server, username and password.
+4. Pick your categories and start watching.
+
+## Good to know
+
+- **Davis TV is only the player.** It doesn't come with any channels, movies or subscriptions. You need your own IPTV service that gives you an Xtream Codes login.
+- Needs Android 6 or newer. It isn't for iPhone.
+
+## Davis TV on your other screens
+
+- [Android TV and NVIDIA Shield](https://github.com/davis422/davis-tv-android)
+- [Windows](https://github.com/davis422/davis-tv)
