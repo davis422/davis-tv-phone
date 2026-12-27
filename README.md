@@ -22,6 +22,7 @@ Davis TV turns your IPTV subscription into a proper TV experience on your phone,
 - **Only the channels you care about.** Pick the categories you want and hide the rest.
 - **Movies and series too.** Pick up where you left off.
 - **Search, favorites and recently watched**, so you're never scrolling through thousands of channels.
+- **Updates itself.** When there's a new version, it downloads right from the app.
 
 ## Get started
 
@@ -33,6 +34,7 @@ Davis TV turns your IPTV subscription into a proper TV experience on your phone,
 ## Good to know
 
 - **Davis TV is only the player.** It doesn't come with any channels, movies or subscriptions. You need your own IPTV service that gives you an Xtream Codes login.
+- Something not working? Go to **Settings**, then **Report a problem**. The report doesn't include your login.
 - Needs Android 6 or newer. It isn't for iPhone.
 
 ## Davis TV on your other screens
