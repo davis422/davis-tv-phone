@@ -18,9 +18,9 @@ Davis TV turns your IPTV subscription into a proper TV experience on your phone,
 
 ## What makes it great
 
-- **A real TV guide.** See what's on now and what's coming up while you keep watching at the top.
+- **A real TV guide.** See what's on now and what's coming up while you keep watching at the top. It's saved on your phone, so it's there right away.
 - **Only the channels you care about.** Pick the categories you want and hide the rest.
-- **Movies and series too.** Pick up where you left off.
+- **Movies and series too.** A to Z, with search, sorting and a quick jump to any letter. Pick up where you left off.
 - **Search, favorites and recently watched**, so you're never scrolling through thousands of channels.
 - **Updates itself.** When there's a new version, it downloads right from the app.
 
