@@ -22,6 +22,8 @@ Davis TV turns your IPTV subscription into a proper TV experience on your phone,
 - **Only the channels you care about.** Pick the categories you want and hide the rest.
 - **Movies and series too.** A to Z, with search, sorting and a quick jump to any letter. They play at the top while you keep browsing, and a tap goes full screen. Pick up where you left off.
 - **Search, favorites and recently watched**, so you're never scrolling through thousands of channels.
+- **Keeps playing.** The player floats over your home screen, and the sound can stay on with the screen locked. Turn that on in Settings.
+- **Handles dead channels.** It tries five times, tells you what's wrong, and can keep checking until the channel is back.
 - **Updates itself.** When there's a new version, it downloads right from the app.
 
 ## Get started
