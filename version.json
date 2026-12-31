@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "notes": "Movies and series from A to Z, with search, sorting and jump to a letter. A much faster guide and category list.",
-  "url": "https://github.com/davis422/davis-tv-phone/releases/download/v1.2.0/DavisTV-Phone-1.2.apk",
-  "sha256": "696b2d163308232ee534a1b59766e7b9786478d48054ab8ad37e47c28fac7cdc",
-  "size": 9029164
+  "version": "1.3.0",
+  "notes": "Movies and shows play in a small player at the top, so you can keep browsing. Tap the picture for full screen.",
+  "url": "https://github.com/davis422/davis-tv-phone/releases/download/v1.3.0/DavisTV-Phone-1.3.apk",
+  "sha256": "8f29572dcf91ede6d976f64a2198f6da82fbd0e971b28b3cb6ecf447029384a0",
+  "size": 9033401
 }
