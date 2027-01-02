@@ -1,7 +1,7 @@
 {
-  "version": "1.6.0",
-  "notes": "Keep the sound on with the screen locked, a floating player from any page, and channels that go down now say so and can come back by themselves.",
-  "url": "https://github.com/davis422/davis-tv-phone/releases/download/v1.6.0/DavisTV-Phone-1.6.apk",
-  "sha256": "dadcd5b8d457a511a1365085e6337a9073db268f3fab1e3a49021710d07386ba",
-  "size": 9041595
+  "version": "1.7.0",
+  "notes": "Save more than one playlist and switch between them without signing in again. Add one in Settings, then Playlists. You can also sign in with a portal and MAC address or an M3U link now.",
+  "url": "https://github.com/davis422/davis-tv-phone/releases/download/v1.7.0/DavisTV-Phone-1.7.apk",
+  "sha256": "ddd0c1ed5be02112f2908f5476aba4061a240e0ec73d895a0715d061a9547bee",
+  "size": 9074433
 }
