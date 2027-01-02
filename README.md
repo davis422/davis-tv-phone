@@ -1,8 +1,8 @@
-# Davis TV for Android phones
+# Davis TV: free IPTV player for Android phones
 
 **The greatest IPTV player of all time, now in your pocket.** (According to Davis. Try it and argue with him.)
 
-Davis TV turns your IPTV subscription into a proper TV experience on your phone, with a real channel guide built for your thumb. Free, with no ads.
+Davis TV turns your IPTV subscription into a proper TV experience on your phone, with a real channel guide built for your thumb. Free, with no ads. Sign in with Xtream Codes, a portal and MAC address (Stalker or MAG), or an M3U playlist link.
 
 ### [⬇ Download Davis TV for Android phones](https://github.com/davis422/davis-tv-phone/releases/latest)
 
@@ -15,6 +15,8 @@ Davis TV turns your IPTV subscription into a proper TV experience on your phone,
 ![A football game in full screen](picture-fullscreen.png)
 
 *The channels, shows and movies in these pictures are made up for the demo.*
+
+**Like it?** Tap the star at the top of this page. It helps other people find it. Ideas and problems are welcome [here](https://github.com/davis422/davis-tv-phone/issues).
 
 ## What makes it great
 
@@ -44,4 +46,5 @@ Davis TV turns your IPTV subscription into a proper TV experience on your phone,
 ## Davis TV on your other screens
 
 - [Android TV and NVIDIA Shield](https://github.com/davis422/davis-tv-android)
+- [SmartTube + Davis TV](https://github.com/davis422/davis-tv-smarttube), YouTube and IPTV in one Android TV app, with both on screen at once
 - [Windows](https://github.com/davis422/davis-tv)
